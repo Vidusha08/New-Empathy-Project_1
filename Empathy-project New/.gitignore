@@ -35,5 +35,5 @@ build/
 dist/
 *.egg-info/
 
-# Generated output
-output/
+# Local cache
+.cache/
